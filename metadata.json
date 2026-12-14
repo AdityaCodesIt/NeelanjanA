@@ -1,0 +1,6 @@
+{
+  "name": "Neelanjan — Classical Vedic Astrology",
+  "description": "Clarity through classical Vedic astrology. Consultations, Kundli analysis, Muhurat, and Vichar essays grounded in the Parashara tradition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
